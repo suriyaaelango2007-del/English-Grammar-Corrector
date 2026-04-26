@@ -1,4 +1,4 @@
- 📝 English Grammar Corrector (Gradio + OpenAI)
+### 📝 English Grammar Corrector (Gradio + OpenAI)
 
 A simple Gradio web app that fixes grammar, spelling, and punctuation using the OpenAI API.  
 You can optionally get concise explanations of the changes made.
